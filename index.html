@@ -1,0 +1,1285 @@
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <title>Sephora Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="top-bar">
+      <div class="left">
+        <button class="auth-btn">👤 Sign In / Register</button>
+      </div>
+      <h1 class="logo">SEPHORA</h1> <!-- Centered title -->
+
+      <div class="right">
+        <span class="wishlist">❤️ Wishlist</span>
+        <span class="bag">🛍️ Bag</span>
+      </div>
+    </div>
+<!-- Sign In / Register Modal -->
+<div id="authModal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    
+    <h2 id="modalTitle">Register</h2>
+    <p id="modalDesc">Create your account to Sephora </p>
+    
+    <!-- Registration Form -->
+    <form id="registerForm" onsubmit="handleRegister(event)">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <input type="password" placeholder="Confirm Password" required />
+      <label>
+        <input type="checkbox" required />
+        I agree to the terms and conditions
+      </label>
+      <button type="submit" class="register-btn">Register</button>
+      <p>Already have an account? <a href="#">Login</a></p>
+    </form>
+
+    <!-- Success Message -->
+    <div id="successMsg" class="hidden">
+      <h3 style="color: hotpink;">🎉 You have successfully registered!</h3>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+  </header>
+
+</body>
+<!-- Navigation Menu -->
+<nav class="main-nav">
+  <a href="#NEW">NEW</a>
+  <a href="#BRANDS">BRANDS</a>
+  <a href="#MAKEUP">MAKEUP</a>
+  <a href="#SKINCARE">SKINCARE</a>
+  <a href="#HAIR">HAIR</a>
+  <a href="#FRAGRANCE">FRAGRANCE</a>
+</nav>
+  </header>
+  <section class="brand-banner">
+    <h2 class="section-heading">BRAND OF THE MONTH</h2>
+    <div class="center-banner">
+      <img src="WhatsApp Image 2025-08-04 at 10.49.45_b0d2eb55.jpg" 
+           alt="NARS Brand of the Month" 
+           width="1200" 
+           height="500" />
+    </div>
+    
+  </section>
+  
+    <section class="POPULAR-SKINCARE">
+  <h2>POPULAR-SKINCARE</h2>
+
+  <div class="slider-container">
+    <!-- Left Scroll Button -->
+    <button class="nav-button left" onclick="scrollSlider('skincareSlider', 'left')">&#10094;</button>
+
+    <!-- Product Slider -->
+    <div class="slider" id="skincareSlider">
+
+      <!-- Product Card 1 -->
+      <div class="product-card">
+        <img src="image copy.png" alt="Night Repair" width="200" />
+        <h4>Estee Lauder</h4>
+        <p>Night Repair</p>
+        <p class="price"><strong>₹4500</strong></p>
+        <div class="actions">
+           <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+
+        </div>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="product-card">
+        <img src="image.png" alt="Moisturizer" width="200" />
+        <h4>CAUDALIE</h4>
+        <p>Vinosun High Protection SPF 50 Cream • 50ml</p>
+        <p class="price"><strong>₹1450</strong></p>
+        <div class="actions">
+           <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+
+          </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="product-card">
+        <img src="image copy 2.png" alt="Hydrating Gel" width="200" />
+        <h4>Clinique</h4>
+        <p>Hydrating Gel</p>
+        <p class="price"><strong>₹3000</strong></p>
+        <div class="actions">
+         <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+
+        </div>
+      </div>
+
+      <!-- Product Card 4 -->
+      <div class="product-card">
+        <img src="image copy 3.png" alt="Mini Lotion" width="200" />
+        <h4>Rare Beauty</h4>
+        <p>Mini Lotion</p>
+        <p class="price"><strong>₹3800</strong></p>
+        <div class="actions">
+          <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+
+        </div>
+      </div>
+
+      <!-- Product Card 5 -->
+      <div class="product-card">
+        <img src="image copy 7.png" alt="Blush" width="200" />
+        <h4>Nars</h4>
+        <p>The Multiple Blush</p>
+        <p class="price"><strong>₹3500</strong></p>
+        <div class="actions">
+        <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+
+        </div>
+      </div>
+
+      <!-- Product Card 6 -->
+      <div class="product-card">
+        <img src="image copy 6.png" alt="Face Cleanser" width="200" />
+        <h4>Kama Ayurveda</h4>
+        <p>Rose Jasmine Face Cleanser • 50ml</p>
+        <p class="price"><strong>₹300</strong></p>
+        <div class="actions">
+           <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Scroll Button -->
+    <button class="nav-button right" onclick="scrollSlider('skincareSlider', 'right')">&#10095;</button>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS SECTION -->
+<section class="slider-section" id="new">
+  <h2>NEW ARRIVALS</h2>
+  <div class="slider-container">
+    <!-- Left Scroll Button -->
+    <button class="slider-btn left" onclick="scrollSlider('newSlider','left')">&#10094;</button>
+    
+    <div class="slider" id="newSlider">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="image copy 11.png" alt="New Arrival 1" width="250">
+        <h4>Givenchy</h4>
+        <p>Irresistible Eau De Parfum Nude Velvet • 80ml</p>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="price">₹8,500</div>
+        <div class="actions">
+          <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="image copy 30.png" alt="New Arrival 2" width="200">
+        <h4>Percy & Reed</h4>
+        <p>Give Me Strength Hair Mask • 200g</p>
+        <div class="rating">⭐⭐⭐☆☆</div>
+        <div class="price">₹1,299</div>
+        <div class="actions">
+          <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+         
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="image copy 9.png" alt="New Arrival 3" width="200">
+        <h4>Elizabeth Arden</h4>
+        <p>Visible Difference Cream Foaming Cleanser • 150ml</p>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="price">₹2,500</div>
+        <div class="actions">
+         <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="image copy 29.png" alt="New Arrival 4" width="200">
+        <h4>New Dior</h4>
+        <p>Capture Totale Le Sérum • 50ml</p>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="price">₹10,999</div>
+        <div class="actions">
+          <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Scroll Button -->
+    <button class="slider-btn right" onclick="scrollSlider('newSlider','right')">&#10095;</button>
+  </div>
+</section>
+
+
+
+<!-- MAKEUP SECTION -->
+<section class="slider-section" id="makeup">
+  <h2>MAKEUP</h2>
+  <div class="slider-container">
+    <button class="slider-btn left" onclick="scrollSlider('makeupSlider','left')">&#10094;</button>
+    
+    <div class="slider" id="makeupSlider">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="image copy 12.png" alt="MAC Lipstick" width="200">
+        <h4>MAC Matte Lipstick</h4>
+        <p>Shade: Ruby Woo • 3g</p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="image copy 13.png" alt="Maybelline Foundation" width="200">
+        <h4>Maybelline Fit Me Foundation</h4>
+        <p>Shade: 128 Warm Nude • 30ml</p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="image copy 14.png" alt="Mascara" width="200">
+        <h4>L'Oréal Voluminous Mascara</h4>
+        <p>Blackest Black • Waterproof</p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="image copy 15.png" alt="Rare Beauty Highlighter" width="200">
+        <h4>Rare Beauty</h4>
+        <p>Positive Light Silky Touch Highlighter</p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn right" onclick="scrollSlider('makeupSlider','right')">&#10095;</button>
+  </div>
+</section>
+
+<!-- SKINCARE SECTION -->
+<section class="slider-section" id="skincare">
+  <h2>SKINCARE</h2>
+  <div class="slider-container">
+    <button class="slider-btn left" onclick="scrollSlider('skincareSlider','left')">&#10094;</button>
+    
+    <div class="slider" id="skincareSlider">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="image copy 16.png" alt="Moisturizer" width="200">
+        <h4>Neutrogena Hydro Boost</h4>
+        <p>Water Gel Moisturizer • 50g</p>
+        <p><strong>₹999</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="image copy 17.png" alt="Serum" width="200">
+        <h4>The Ordinary Niacinamide</h4>
+        <p>Niacinamide 10% + Zinc 1% • 30ml</p>
+        <p><strong>₹650</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="image copy 18.png" alt="Cleanser" width="200">
+        <h4>Cetaphil Gentle Skin Cleanser</h4>
+        <p>For all skin types • 125ml</p>
+        <p><strong>₹299</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="image copy 19.png" alt="Sunscreen" width="200">
+        <h4>Minimalist SPF 50</h4>
+        <p>Broad Spectrum PA+++ Sunscreen • 50g</p>
+        <p><strong>₹499</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn right" onclick="scrollSlider('skincareSlider','right')">&#10095;</button>
+  </div>
+</section>
+
+
+  <!-- HAIR SECTION -->
+<section class="slider-section" id="hair">
+  <h2>HAIR</h2>
+  <div class="slider-container">
+    <button class="slider-btn left" onclick="scrollSlider('hairSlider','left')">&#10094;</button>
+    
+    <div class="slider" id="hairSlider">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="image copy 20.png" alt="Shampoo" width="200">
+        <h4>MOROCCANOIL</h4>
+        <p>Restorative Hair Mask • 250ml</p>
+        <p><strong>₹3870</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="image copy 21.png" alt="Hair Oil" width="200">
+        <h4>FOREST ESSENTIALS
+        </h4>
+        <p>Hair Cleanser Ayurvedic Shampoo • 200ml
+        </p>
+        <p><strong>₹1695</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="image copy 22.png" alt="Hair Serum" width="200">
+        <h4>EHANZ DE FUKO</h4>
+        <p>Claymation• 100ml</p>
+        <p><strong>₹1259</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="image copy 24.png" alt="Hair Mask" width="200">
+        <h4>Sephora Collection</h4>
+        <p>Cleansing Scalp Scrub</p>
+        <p><strong>₹2000</strong></p>
+        <div class="product-actions">
+          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="wishlist-btn">♡ Wishlist</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn right" onclick="scrollSlider('hairSlider','right')">&#10095;</button>
+  </div>
+</section>
+
+<!-- FRAGRANCE SECTION -->
+<section class="slider-section" id="fragrance">
+  <h2>FRAGRANCE</h2>
+  <div class="slider-container">
+    <button class="slider-btn left" onclick="scrollSlider('fragranceSlider','left')">&#10094;</button>
+
+    <div class="slider" id="fragranceSlider">
+      <!-- Product Card 1 -->
+      <div class="product-card">
+        <img src="image copy 23.png" alt="Perfume 1" width="200">
+        <h3>Lancôme</h3>
+        <p>Idole Eau De Perfume • 25ml</p>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="price">₹4,000</div>
+        <div class="actions">
+           <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+        </div>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="product-card">
+        <img src="image copy 26.png" alt="Perfume 2" width="170">
+        <h3>Burberry</h3>
+        <p>Goddess Eau De Perfume • 100ml</p>
+        <div class="rating">⭐⭐⭐☆☆</div>
+        <div class="price">₹999</div>
+        <div class="actions">
+         <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="product-card">
+        <img src="image copy 25.png" alt="Perfume 3" width="180">
+        <h3>Dior</h3>
+        <p>J'adore Eau De Perfume Infinissime</p>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <div class="price">₹1,899</div>
+        <div class="actions">
+          <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+        </div>
+      </div>
+
+      <!-- Product Card 4 (New) -->
+      <div class="product-card">
+        <img src="image copy 27.png" alt="Perfume 4" width="180">
+        <h3>Gucci</h3>
+        <p>Bloom Eau De Perfume • 50ml</p>
+        <div class="rating">⭐⭐⭐⭐☆</div>
+        <div class="price">₹3,500</div>
+        <div class="actions">
+          <button class="add-to-cart-btn" onclick="addToCart('Nars The Multiple Blush')">Add to Cart</button>
+<button class="wishlist" onclick="addToWishlist('Nars The Multiple Blush')">🩷</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn right" onclick="scrollSlider('fragranceSlider','right')">&#10095;</button>
+  </div>
+</section>
+ 
+
+<!-- FOOTER SECTION -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <h4>ABOUT US</h4>
+      <ul>
+        <li><a href="#">About Sephora</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Sitemap</a></li>
+        <li><a href="#">International</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-column">
+      <h4>CUSTOMER CARE</h4>
+      <ul>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Find a Store</a></li>
+        <li><a href="#">Beauty Services</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>BEAUTY PASS REWARDS</h4>
+      <div class="beauty-pass-logo">
+        <p><strong>SEPHORA</strong></p>
+        <p>BEAUTY PASS</p>
+        <a href="#" class="explore-btn">Explore Benefits</a>
+      </div>
+    </div>
+  
+  <div class="footer-bottom">
+    <p>© 2025 SEPHORA | RECREATED ❤️ by Rama</p>
+  </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
+CSS
+/* General Reset and Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+/* Body Background */
+body {
+  background: linear-gradient(to right, pink, #ffc0cb);
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #fff0f5;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #ffd6e8;
+}
+/* Modal Overlay */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Hide Modal by Default */
+.hidden {
+  display: none;
+}
+
+/* Modal Box */
+.modal-content {
+  background-color: #ffe6f0;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Form Inputs */
+.modal-content input[type="text"],
+.modal-content input[type="email"],
+.modal-content input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ffb6c1;
+  border-radius: 5px;
+}
+
+/* Register Button */
+.register-btn {
+  width: 100%;
+  background-color: rgb(240, 17, 162);
+  color: palevioletred;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+/* Close Button */
+.close-btn {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ff69b4;
+}
+
+
+
+.auth-btn {
+  background-color: #ff69b4;
+  border: none;
+  padding: 8px 12px;
+  color:pink;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.right span {
+  margin-left: 20px;
+  font-weight: 500;
+  color: #d63384;
+}
+
+/* Main Header */
+.main-header {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 2.5rem;
+  color: #c71585;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+/* Navigation Menu */
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #ffe6f0;
+  padding: 10px 0;
+}
+
+.main-nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: #ff1493;
+}
+
+/* Centered Banner */
+.center-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.center-banner img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+.product-card {
+  min-width: 180px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.price {
+  color: plum;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.actions button:hover {
+  background-color: palevioletred5;
+}
+
+.wishlist {
+  background-color: palevioletred;
+  font-size: 20px;
+}
+/* Product Card Styling */
+.product-card {
+  min-width: 200px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: gold;
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: palevioletred;
+  margin: 5px 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  background-color: #f8d7e5;
+}
+
+.wishlist {
+  background-color: transparent;
+  font-size: 20px;
+}
+/* Skincare Store Carousel */
+.skincare-store {
+  padding: 40px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.skincare-store h2 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.skincare-store p {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.skincare-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scrollbar-width: none;
+}
+
+.skincare-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.skincare-item {
+  flex: 0 0 auto;
+  width: 100px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.skincare-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #f0c6d3;
+  transition: transform 0.3s ease;
+}
+
+.skincare-item:hover img {
+  transform: scale(1.1);
+}
+
+.skincare-item span {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #333;
+}
+/* Pink Add to Cart Button */
+.add-to-cart-btn {
+  background-color: #ff69b4; /* Pink */
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #ff1493; /* Darker pink on hover */
+}
+
+
+/* Section Styles */
+.slider-section {
+  padding: 30px 20px;
+  background-color: #fffafa;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(255, 182, 193, 0.1);
+}
+
+.slider-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #c2185b;
+}
+
+/* Slider Container & Buttons */
+.slider-container {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-btn {
+  background-color: #ffb6c1;
+  border: none;
+  padding: 10px 16px;
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+  border-radius: 50%;
+}
+
+.slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+/* Product Card */
+.product-card {
+  flex: 0 0 auto;
+  width: 250px;
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Add to Cart & Wishlist Buttons */
+.product-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.add-to-cart-btn,
+.wishlist-btn {
+  padding: 8px 12px;
+  font-size: 13px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn {
+  background-color: #ff69b4;
+  color: #fff;
+}
+
+.add-to-cart-btn:hover {
+  background-color: palevioletred;
+}
+
+.wishlist-btn {
+  background-color: #fff;
+  color: #ff69b4;
+  border: 1px solid #ff69b4;
+}
+
+.wishlist-btn:hover {
+  background-color: #ff69b4;
+  color: #fff;
+}
+/* Slider Section */
+.slider-section {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+}
+
+.slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.product-card {
+  min-width: 180px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.rating {
+  color: gold;
+  margin: 5px 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.actions button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background-color: #f0f0f0;
+}
+
+.wishlist {
+  background-color: transparent;
+  font-size: 20px;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.slider-btn.left { left: 0; }
+.slider-btn.right { right: 0; }
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: palevioletred;
+  margin: 5px 0;
+}
+
+.old-price {
+  font-size: 14px;
+  color: #888;
+  text-decoration: line-through;
+  margin-left: 5px;
+}
+
+
+
+/* Footer Styling */
+.footer {
+  background-color: #f6f6f6;
+  padding: 40px 20px;
+  color:palevioletred;
+  border-top: 1px solid #ddd;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+  min-width: 180px;
+}
+
+.footer-column h4 {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: palevioletred;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #c71585;
+}
+
+.beauty-pass-logo {
+  background-color: #fff;
+  padding: 15px;
+  border: 1px solid #ccc;
+  text-align: center;
+  font-size: 14px;
+  color:palevioletred;
+}
+
+.beauty-pass-logo p:first-child {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.explore-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background-color:pink;
+  color: #fff;
+  padding: 8px 16px;
+  font-weight: 600;
+  font-size: 13px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #333;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 30px;
+  font-size: 13px;
+  color: #777;
+  border-top: 1px solid #ccc;
+  margin-top: 40px;
+}  
+JAVASCRIPT
+document.querySelector('.auth-btn').addEventListener('click', () => {
+  document.getElementById('authModal').classList.remove('hidden');
+});
+
+function closeModal() {
+  document.getElementById('authModal').classList.add('hidden');
+}
+function handleRegister(event) {
+  event.preventDefault(); // prevent page reload
+
+  // Hide form, show success message
+  document.getElementById('registerForm').classList.add('hidden');
+  document.getElementById('successMsg').classList.remove('hidden');
+  document.getElementById('modalTitle').textContent = "Success!";
+  document.getElementById('modalDesc').textContent = " ";
+}
+
+function closeModal() {
+  const modal = document.getElementById('authModal');
+  modal.classList.add('hidden');
+
+  // Reset form and message when modal closes
+  document.getElementById('registerForm').reset();
+  document.getElementById('registerForm').classList.remove('hidden');
+  document.getElementById('successMsg').classList.add('hidden');
+  document.getElementById('modalTitle').textContent = "Register";
+  document.getElementById('modalDesc').textContent = "Create your account to shop beauty products!";
+}
+
+// User & Cart
+let currentUser = null;
+let cart = [];
+function scrollSlider(id, direction) {
+  const slider = document.getElementById(id);
+  const scrollAmount = 220;
+  slider.scrollBy({
+    left: direction === 'left' ? -scrollAmount : scrollAmount,
+    behavior: 'smooth'
+  });
+}
+
+function addToCart(productName) {
+  alert(`${productName} added to cart!`);
+}
+
+function addToWishlist(productName) {
+  alert(`${productName} added to wishlist!`);
+}
+
+// Render Product Cards
+function renderSection(sectionName, data) {
+  const slider = document.getElementById(sectionName + "Slider");
+  data.forEach(p => {
+    const card = document.createElement("div");
+    card.className = "product-card";
+    card.innerHTML = `
+      <img src="https://via.placeholder.com/180x180?text=${p.brand}" />
+      <h4>${p.brand}</h4>
+      <p>${p.name}</p>
+      <p><strong>₹${p.price}</strong></p>
+      <button class="add-to-cart">Add to Cart</button>
+    `;
+    card.querySelector("button").addEventListener("click", () => addToCart(p));
+    slider.appendChild(card);
+  });
+}
+
+
+
+// Loop through each section
+for (const [section, data] of Object.entries(products)) {
+  renderSection(section, data);
+}
+
+// Horizontal Scroll Slider
+function scrollSlider(sliderId, direction) {
+  const slider = document.getElementById(sliderId);
+  const scrollAmount = 300;
+  slider.scrollLeft += (direction === "left" ? -scrollAmount : scrollAmount);
+}
+
+// Add to Cart
+function addToCart(product) {
+  cart.push(product);
+  alert(`${product.name} added to cart!`);
+  updateCartIcon();
+}
+
+// Update Bag Icon Count
+function updateCartIcon() {
+  const bag = document.querySelector(".bag");
+  bag.textContent = `🛍️ Bag (${cart.length})`;
+}
+
+// Sign In / Register Logic
+document.querySelector(".auth-btn").addEventListener("click", () => {
+  if (!currentUser) {
+    const name = prompt("Enter your name to Sign In or Register:");
+    if (name) {
+      currentUser = name;
+      document.querySelector(".auth-btn").textContent = `👤 Hello, ${currentUser}`;
+      alert(`Welcome, ${currentUser}!`);
+    }
+  } else {
+    const logout = confirm("Do you want to Sign Out?");
+    if (logout) {
+      currentUser = null;
+      cart = [];
+      document.querySelector(".auth-btn").textContent = `👤 Sign In / Register`;
+      updateCartIcon();
+      alert("Signed out!");
+    }
+  }
+});
+
+// Footer Interactivity
+document.addEventListener("DOMContentLoaded", function () {
+  const backToTopBtn = document.getElementById("backToTop");
+
+  // Show back to top button on scroll
+  window.addEventListener("scroll", () => {
+    backToTopBtn.style.display = window.scrollY > 300 ? "block" : "none";
+  });
+
+  // Scroll smoothly to top
+  backToTopBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  // Dynamic year in footer
+  const yearContainer = document.querySelector(".footer-bottom p");
+  if (yearContainer) {
+    const currentYear = new Date().getFullYear();
+    yearContainer.innerHTML = `&copy; ${currentYear} Sephora India`;
+  }
+});
